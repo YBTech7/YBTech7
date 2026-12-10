@@ -1,0 +1,19 @@
+name: Public website availability
+on:
+  schedule:
+    - cron: '29 6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/health_snapshot.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: availability-evidence
+          path: health/
+          if-no-files-found: warn

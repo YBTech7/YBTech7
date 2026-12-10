@@ -2,7 +2,7 @@ name: Portfolio Pages
 on:
   push:
     branches: [main]
-    paths: ['site/**','.github/workflows/portfolio-pages.yml']
+    paths: ['site/**','assets/**','scripts/build_site.py','scripts/check_site.py','.github/workflows/portfolio-pages.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -12,16 +12,30 @@ concurrency:
   group: portfolio-pages
   cancel-in-progress: false
 jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/build_site.py && python3 scripts/check_site.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
   deploy:
+    needs: build
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
         with:
-          path: site
+          enablement: true
       - id: deployment
         uses: actions/deploy-pages@v4
+      - name: Live smoke verification
+        run: |
+          for i in {1..10}; do
+            if curl -fsSL https://ybtech7.github.io/YBTech7/ | grep -q "Y &amp; B"; then exit 0; fi
+            sleep 10
+          done
+          exit 1

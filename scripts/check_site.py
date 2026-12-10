@@ -1,19 +1,26 @@
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit
-import json
-class Links(HTMLParser):
- def handle_starttag(self, tag, attrs):
-  for k,v in attrs:
-   if k not in ('href','src') or not v: continue
-   u=urlsplit(v)
-   if not u.scheme and not u.netloc and u.path:
-    target=(Path('site')/u.path).resolve()
-    assert target.is_file(), f'Broken local link: {v}'
-for page in Path('site').glob('*.html'):Links().feed(page.read_text())
-projects=json.loads(Path('site/projects.json').read_text())
-assert len(projects)==4 and len({p['slug'] for p in projects})==4
-for page in ['index','showcase','status','lab','insights','brochure','contact','privacy']:
- assert (Path('site')/(page+'.html')).is_file(),page
-for project in projects:assert project['evidence'].startswith(project['url']+'/actions/runs/')
-print('Site links and evidence structure validated')
+import json,xml.etree.ElementTree as ET
+site=Path("_site").resolve()
+assert site.is_dir(),"Build site first"
+class Checker(HTMLParser):
+ def __init__(self,page): super().__init__();self.page=page
+ def handle_starttag(self,tag,attrs):
+  for key,value in attrs:
+   if key not in ("href","src") or not value:continue
+   u=urlsplit(value)
+   if u.scheme or u.netloc:continue
+   if not u.path:continue
+   target=(self.page.parent/u.path).resolve()
+   assert target.is_relative_to(site),value
+   assert target.is_file(),f"{self.page}: {value}"
+for page in site.glob("*.html"):Checker(page).feed(page.read_text())
+for p in [*site.rglob("*.svg"),site/"sitemap.xml"]:ET.parse(p)
+projects=json.loads((site/"projects.json").read_text())
+assert len(projects)==4 and len(set(p["slug"] for p in projects))==4
+for p in projects:
+ assert p["evidence"].startswith(p["url"]+"/actions/runs/")
+for name in ("index","showcase","lab","status","insights","brochure","contact","privacy"):
+ assert (site/(name+".html")).is_file(),name
+print("PASS: built assets, links, SVG/XML, project evidence")

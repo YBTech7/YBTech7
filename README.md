@@ -1,0 +1,53 @@
+<div align="center">
+
+<img src="./assets/brand-banner.svg" width="100%" alt="Y and B Technology mocha and champagne engineering banner" />
+
+### Y & B Technology · Engineering Intelligence
+
+**Engineering Intelligence. Automating the Future.**
+
+[![Y & B Technology](https://img.shields.io/badge/Y_%26_B_Technology-Engineering-916E55?style=for-the-badge)](https://github.com/YBTech7/YandBTechnology)
+[![Projects](https://img.shields.io/badge/Projects-Public_Evidence-4A372A?style=for-the-badge)](https://github.com/YBTech7?tab=repositories)
+
+</div>
+
+## Featured engineering portfolio
+
+The following public repositories belong to **YBTech7**. Workflow outcomes are dated evidence, not proof of current uptime, customer acceptance or completion.
+
+| Project | Public scope | Evidence |
+| --- | --- | --- |
+| [**Y & B Technology**](https://github.com/YBTech7/YandBTechnology) | React/TypeScript corporate site presenting automation, AI solutions and systems integration; IntelliFlow is a synthetic-data demonstration. | [Nov 16, 2026 deployment](https://github.com/YBTech7/YandBTechnology/actions/runs/43946581493) |
+| [**Pio Languisan**](https://github.com/YBTech7/PioOrlyLanguisan) | Professional services website with technology and customer operations content. | [Nov 20, 2026 deployment](https://github.com/YBTech7/PioOrlyLanguisan/actions/runs/44682903905) |
+| [**Profile Practice**](https://github.com/YBTech7/TestProfilePractice) | Engineering practice repository with TypeScript, server and testing resources. | [Nov 19, 2026 deployment](https://github.com/YBTech7/TestProfilePractice/actions/runs/44479823503) |
+| [**Backup Test**](https://github.com/YBTech7/Back-up-Test) | Public TypeScript backup/testing repository; not presented as a production product. | [Nov 19, 2026 deployment](https://github.com/YBTech7/Back-up-Test/actions/runs/44519059701) |
+
+**Explore:** [Interactive project gallery](https://ybtech7.github.io/YBTech7/showcase.html) · [Printable brochure](https://ybtech7.github.io/YBTech7/brochure.html) · [Case studies](./docs/project-showcase.md)
+
+## Architecture & technology
+
+<img src="./assets/architecture.svg" width="100%" alt="Conceptual web and automation architecture with frontend, API and data layers" />
+
+Repository-evidenced technologies include React, TypeScript, Vite, Tailwind CSS, Three.js, Express and test tooling. The architecture is illustrative and not a verified deployment topology.
+
+## Public engineering intelligence
+
+<img src="https://raw.githubusercontent.com/YBTech7/YBTech7/profile-intelligence/metrics.svg" width="100%" alt="Automatically generated public repository metrics" />
+<img src="https://raw.githubusercontent.com/YBTech7/YBTech7/profile-intelligence/city.svg" width="100%" alt="Isometric repository activity illustration" />
+<img src="https://raw.githubusercontent.com/YBTech7/YBTech7/profile-intelligence/pacman.svg" width="100%" alt="Decorative animated engineering tokens" />
+
+### Contribution visualization
+
+<picture><source media="(prefers-color-scheme:dark)" srcset="https://raw.githubusercontent.com/YBTech7/YBTech7/contribution-snake/snake-dark.svg"/><source media="(prefers-color-scheme:light)" srcset="https://raw.githubusercontent.com/YBTech7/YBTech7/contribution-snake/snake-light.svg"/><img width="100%" src="https://raw.githubusercontent.com/YBTech7/YBTech7/contribution-snake/snake-dark.svg" alt="GitHub contribution snake"/></picture>
+
+## Development evidence
+
+- **November 16, 2026:** [Y & B Technology deployment passed](https://github.com/YBTech7/YandBTechnology/actions/runs/43946581493).
+- **November 19, 2026:** [Profile practice](https://github.com/YBTech7/TestProfilePractice/actions/runs/44479823503) and [backup test](https://github.com/YBTech7/Back-up-Test/actions/runs/44519059701) workflows passed.
+- **November 20, 2026:** [Pio Languisan website deployment passed](https://github.com/YBTech7/PioOrlyLanguisan/actions/runs/44682903905).
+
+## Connect & explore
+
+[Company repository](https://github.com/YBTech7/YandBTechnology) · [Public repositories](https://github.com/YBTech7?tab=repositories) · [Project explorer](https://ybtech7.github.io/YBTech7/showcase.html) · [Developer lab](https://ybtech7.github.io/YBTech7/lab.html)
+
+<sub>Visual design: Mocha #916E55 · Champagne #D9BE9D · Ivory #FFF9F4 · Espresso #4A372A. The showcase contains conceptual diagrams and does not present fictional dashboards as real performance evidence.</sub>

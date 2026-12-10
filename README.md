@@ -58,6 +58,19 @@ Repository-evidenced technologies include React, TypeScript, Vite, Tailwind CSS,
 - **November 19, 2026:** [Profile practice](https://github.com/YBTech7/TestProfilePractice/actions/runs/44479823503) and [backup test](https://github.com/YBTech7/Back-up-Test/actions/runs/44519059701) workflows passed.
 - **November 20, 2026:** [Pio Languisan website deployment passed](https://github.com/YBTech7/PioOrlyLanguisan/actions/runs/44682903905).
 
+## Engineering reliability and security
+
+[![Showcase validation](https://github.com/YBTech7/YBTech7/actions/workflows/validate-showcase.yml/badge.svg)](https://github.com/YBTech7/YBTech7/actions/workflows/validate-showcase.yml)
+[![Browser and Lighthouse](https://github.com/YBTech7/YBTech7/actions/workflows/browser-quality.yml/badge.svg)](https://github.com/YBTech7/YBTech7/actions/workflows/browser-quality.yml)
+[![CodeQL](https://github.com/YBTech7/YBTech7/actions/workflows/codeql.yml/badge.svg)](https://github.com/YBTech7/YBTech7/actions/workflows/codeql.yml)
+[![Pages](https://github.com/YBTech7/YBTech7/actions/workflows/portfolio-pages.yml/badge.svg)](https://github.com/YBTech7/YBTech7/actions/workflows/portfolio-pages.yml)
+
+- [Deployment and rollback runbook](./docs/RELIABILITY.md) · [Security policy](./docs/SECURITY.md)
+- [Project verification ledger](./docs/PROJECT-EVIDENCE.md) · [Website availability history](https://github.com/YBTech7/YBTech7/actions/workflows/availability.yml)
+- [Desktop/mobile browser testing and Lighthouse](https://github.com/YBTech7/YBTech7/actions/workflows/browser-quality.yml) · [Read-only workflow dashboard](https://ybtech7.github.io/YBTech7/status.html)
+
+> Workflow badges display actual GitHub Actions status; a green check is not a production uptime guarantee. Pages and dependency-review capabilities may require account configuration.
+
 ## Connect & explore
 
 [Company repository](https://github.com/YBTech7/YandBTechnology) · [Public repositories](https://github.com/YBTech7?tab=repositories) · [Project explorer](https://ybtech7.github.io/YBTech7/showcase.html) · [Developer lab](https://ybtech7.github.io/YBTech7/lab.html)

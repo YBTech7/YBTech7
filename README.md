@@ -73,6 +73,8 @@ Repository-evidenced technologies include React, TypeScript, Vite, Tailwind CSS,
 
 ## Connect & explore
 
-[Company repository](https://github.com/YBTech7/YandBTechnology) · [Public repositories](https://github.com/YBTech7?tab=repositories) · [Project explorer](https://ybtech7.github.io/YBTech7/showcase.html) · [Developer lab](https://ybtech7.github.io/YBTech7/lab.html)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pio_Orly_Languisan-916E55?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pio-orly-languisan-618731455/)
+
+[Company repository](https://github.com/YBTech7/YandBTechnology) · [Public repositories](https://github.com/YBTech7?tab=repositories) · [Project explorer](https://ybtech7.github.io/YBTech7/showcase.html) · [Developer lab](https://ybtech7.github.io/YBTech7/lab.html) · [Pio Orly Languisan — LinkedIn](https://www.linkedin.com/in/pio-orly-languisan-618731455/)
 
 <sub>Visual design: Mocha #916E55 · Champagne #D9BE9D · Ivory #FFF9F4 · Espresso #4A372A. The showcase contains conceptual diagrams and does not present fictional dashboards as real performance evidence.</sub>

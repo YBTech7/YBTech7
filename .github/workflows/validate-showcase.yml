@@ -11,4 +11,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/check_site.py
-      - run: node --check site/app.js
+      - run: node --check site/app.js && node --check site/sw.js
+      - run: python3 -c "from pathlib import Path; import xml.etree.ElementTree as ET; [ET.parse(str(p)) for p in list(Path('assets').glob('*.svg'))+list(Path('site').glob('*.svg'))+[Path('site/sitemap.xml')]]"

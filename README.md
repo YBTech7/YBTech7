@@ -11,6 +11,16 @@
 
 </div>
 
+<div align="center"><img src="./assets/innovation-wave.svg" width="100%" alt="Mocha and champagne animated engineering wave"/></div>
+
+## Our engineering universe
+
+<table><tr><td width="50%"><a href="./docs/project-showcase.md"><img src="./assets/engineering-universe.svg" alt="Engineering capabilities in software, automation and verification"/></a></td><td width="50%"><a href="https://github.com/YBTech7/YandBTechnology"><img src="./assets/ai-ecosystem.svg" alt="Conceptual responsible AI ecosystem"/></a></td></tr></table>
+
+**Explore the portfolio:** [Projects](https://ybtech7.github.io/YBTech7/showcase.html) · [Engineering dashboard](https://ybtech7.github.io/YBTech7/status.html) · [Knowledge base](https://ybtech7.github.io/YBTech7/insights.html) · [Developer tools](https://ybtech7.github.io/YBTech7/lab.html)
+
+> Portfolio website links become accessible after GitHub Pages is enabled and deployment succeeds. These illustrations are conceptual, not measured runtime data.
+
 ## Featured engineering portfolio
 
 The following public repositories belong to **YBTech7**. Workflow outcomes are dated evidence, not proof of current uptime, customer acceptance or completion.
@@ -23,6 +33,8 @@ The following public repositories belong to **YBTech7**. Workflow outcomes are d
 | [**Backup Test**](https://github.com/YBTech7/Back-up-Test) | Public TypeScript backup/testing repository; not presented as a production product. | [Nov 19, 2026 deployment](https://github.com/YBTech7/Back-up-Test/actions/runs/44519059701) |
 
 **Explore:** [Interactive project gallery](https://ybtech7.github.io/YBTech7/showcase.html) · [Printable brochure](https://ybtech7.github.io/YBTech7/brochure.html) · [Case studies](./docs/project-showcase.md)
+
+<a href="https://ybtech7.github.io/YBTech7/showcase.html"><img src="./assets/project-gallery.svg" width="100%" alt="Visual public project showcase"/></a>
 
 ## Architecture & technology
 

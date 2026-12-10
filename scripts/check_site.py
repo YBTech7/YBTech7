@@ -13,5 +13,7 @@ class Links(HTMLParser):
 for page in Path('site').glob('*.html'):Links().feed(page.read_text())
 projects=json.loads(Path('site/projects.json').read_text())
 assert len(projects)==4 and len({p['slug'] for p in projects})==4
+for page in ['index','showcase','status','lab','insights','brochure','contact','privacy']:
+ assert (Path('site')/(page+'.html')).is_file(),page
 for project in projects:assert project['evidence'].startswith(project['url']+'/actions/runs/')
 print('Site links and evidence structure validated')

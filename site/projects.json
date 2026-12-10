@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Y & B Technology",
+    "slug": "YandBTechnology",
+    "type": "Corporate website",
+    "description": "React/TypeScript company website; AI and automation service showcase; IntelliFlow simulation uses synthetic data.",
+    "status": "Historical deployment passed",
+    "date": "2026-11-16",
+    "run": "43946581493",
+    "url": "https://github.com/YBTech7/YandBTechnology",
+    "evidence": "https://github.com/YBTech7/YandBTechnology/actions/runs/43946581493"
+  },
+  {
+    "name": "Pio Languisan",
+    "slug": "PioOrlyLanguisan",
+    "type": "Professional services",
+    "description": "Public professional services website with customer operations, technology and analytics content.",
+    "status": "Historical deployment passed",
+    "date": "2026-11-20",
+    "run": "44682903905",
+    "url": "https://github.com/YBTech7/PioOrlyLanguisan",
+    "evidence": "https://github.com/YBTech7/PioOrlyLanguisan/actions/runs/44682903905"
+  },
+  {
+    "name": "Profile Practice",
+    "slug": "TestProfilePractice",
+    "type": "Engineering laboratory",
+    "description": "Practice project with React/TypeScript, server and testing resources.",
+    "status": "Historical deployment passed",
+    "date": "2026-11-19",
+    "run": "44479823503",
+    "url": "https://github.com/YBTech7/TestProfilePractice",
+    "evidence": "https://github.com/YBTech7/TestProfilePractice/actions/runs/44479823503"
+  },
+  {
+    "name": "Backup Test",
+    "slug": "Back-up-Test",
+    "type": "Testing and backup",
+    "description": "Public backup/testing project; not a commercial production product.",
+    "status": "Historical deployment passed",
+    "date": "2026-11-19",
+    "run": "44519059701",
+    "url": "https://github.com/YBTech7/Back-up-Test",
+    "evidence": "https://github.com/YBTech7/Back-up-Test/actions/runs/44519059701"
+  }
+]

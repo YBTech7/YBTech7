@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ybtech7.github.io/YBTech7/sitemap.xml

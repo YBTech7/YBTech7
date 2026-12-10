@@ -1,0 +1,65 @@
+name: Browser, Lighthouse and accessibility checks
+on:
+  push:
+    branches: [main]
+    paths: ['site/**','assets/**','tests/**','scripts/build_site.py','.github/workflows/browser-quality.yml']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python3 scripts/build_site.py && python3 scripts/check_site.py
+      - run: npm install --no-save --no-package-lock @playwright/test@1.55.0 @axe-core/playwright@4.10.2
+      - run: npx playwright install --with-deps chromium
+      - name: Start local website
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 --directory _site >/tmp/portfolio-server.log 2>&1 &
+          for i in {1..30}; do
+            if curl -fsS http://127.0.0.1:8765/index.html >/dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/portfolio-server.log
+          exit 1
+      - run: npx playwright test --config=tests/playwright.config.mjs
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: browser-test-report
+          path: |
+            tests/playwright-report/
+            test-results/
+          if-no-files-found: ignore
+  lighthouse:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python3 scripts/build_site.py
+      - name: Start local site
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 --directory _site >/tmp/site.log 2>&1 &
+          for i in {1..30}; do curl -fsS http://127.0.0.1:8765/index.html >/dev/null && exit 0; sleep 1; done
+          exit 1
+      - name: Run Lighthouse
+        run: npx --yes lighthouse@12.8.2 http://127.0.0.1:8765/index.html --chrome-flags="--headless --no-sandbox" --only-categories=performance,accessibility,best-practices,seo --output=json --output-path=lighthouse.json --quiet
+      - name: Report scores without inventing results
+        run: |
+          node -e "const x=require('./lighthouse.json');for(const k of ['performance','accessibility','best-practices','seo']){const s=x.categories[k]?.score;if(typeof s!=='number')process.exitCode=1;console.log(k+': '+(s===null?'unavailable':Math.round(s*100)+'/100'))}if(x.categories.accessibility?.score<0.8)process.exitCode=1"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lighthouse-evidence
+          path: lighthouse.json
+          if-no-files-found: ignore

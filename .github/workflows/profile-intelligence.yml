@@ -1,0 +1,26 @@
+name: Profile intelligence
+on:
+  workflow_dispatch:
+  push:
+    paths: ['scripts/generate_intelligence.py','.github/workflows/profile-intelligence.yml']
+  schedule:
+    - cron: '13 4 * * *'
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/generate_intelligence.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: profile-intelligence
+          build_dir: dist-intelligence
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

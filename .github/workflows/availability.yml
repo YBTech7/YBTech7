@@ -1,5 +1,8 @@
 name: Public website availability
 on:
+  push:
+    branches: [main]
+    paths: ['scripts/health_snapshot.py','.github/workflows/availability.yml']
   schedule:
     - cron: '29 6 * * *'
   workflow_dispatch:

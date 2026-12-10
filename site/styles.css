@@ -13,3 +13,6 @@ main{max-width:1240px;padding:0 26px}footer{max-width:1240px;padding:30px 26px}
 [data-searchable][hidden]{display:none!important}
 @media(max-width:850px){.home-hero,.feature-split{grid-template-columns:1fr}.grid-three{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){main,nav,footer{padding-left:16px;padding-right:16px}.home-hero{padding:34px 0}.grid-three,.stats{grid-template-columns:1fr}nav .brand{font-size:17px}.home-hero h1{font-size:38px}}
+
+/* WCAG AA small-text contrast: maintain mocha accents while using a darker ink for labels. */
+.eyebrow{color:#74513A}

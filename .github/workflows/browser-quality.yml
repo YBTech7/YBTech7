@@ -31,7 +31,7 @@ jobs:
           exit 1
       - run: npx playwright test --config=tests/playwright.config.mjs
       - if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: browser-test-report
           path: |
@@ -58,7 +58,7 @@ jobs:
         run: |
           node -e "const x=require('./lighthouse.json');for(const k of ['performance','accessibility','best-practices','seo']){const s=x.categories[k]?.score;if(typeof s!=='number')process.exitCode=1;console.log(k+': '+(s===null?'unavailable':Math.round(s*100)+'/100'))}if(x.categories.accessibility?.score<0.8)process.exitCode=1"
       - if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: lighthouse-evidence
           path: lighthouse.json
